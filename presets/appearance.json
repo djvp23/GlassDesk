@@ -1,0 +1,74 @@
+{
+  "description": "Portable appearance choices only; no app, device, account or monitor data.",
+  "mac-island-dock": {
+    "windhawkSettings": {
+      "taskbarMode": "dock",
+      "hiding.autoHide": 1,
+      "hiding.hideWhen": "windowOver",
+      "hiding.showDelay": 0,
+      "hiding.revealHeight": 0,
+      "hiding.hideDelay": 400,
+      "hiding.showDuration": 320,
+      "hiding.hideDuration": 260,
+      "icons.magnification": 125,
+      "icons.magnificationRange": 150,
+      "icons.onlyApps": 1,
+      "icons.bounceOnLaunch": 1,
+      "icons.keepOpenOnLaunch": 1,
+      "icons.keepOpenDuration": 1500,
+      "dock.iconSize": 28,
+      "dock.iconGap": 8,
+      "dock.bottomGap": 2,
+      "dock.cornerRadius": 22,
+      "dock.background": 1,
+      "dock.backgroundOpacity": 50,
+      "dock.dotIndicator": 1,
+      "dock.hideTray": 1,
+      "animations.enabled": 1,
+      "animations.level": "all",
+      "animations.speed": 125
+    },
+    "inModPreferences": {
+      "islandBar": 1,
+      "islandBarCorners": 1,
+      "islandTheme": 5,
+      "islandGlassBlur": 70,
+      "islandGlassLight": 1,
+      "islandGlassTranslucent": 0,
+      "islandFocusedApp": 1,
+      "islandPower": 0,
+      "islandPet": 0,
+      "islandPetLine": 0,
+      "islandVisualizer": 0,
+      "islandLyrics": 1,
+      "islandLyricsIcon": 0,
+      "islandLyricsInTitle": 0,
+      "islandMedia": 0,
+      "mediaTitle": 0,
+      "mediaButtons": 0,
+      "islandOrder": "m[-o60dGef9gh:;<=>?@ACDF8kKLMNOPQRSTUVWXY\\ajlbcB]^_`ZnHiI17EJ2345",
+      "controls": "network,bluetooth,airplane,nightLight,display,sound,battery"
+    }
+  },
+  "windows-11-file-explorer-styler": {
+    "theme": "LiquidGlass",
+    "backgroundTranslucentEffect": "acrylic",
+    "controlStyles": [
+      {"target": "Grid#HomeViewRootGrid", "styles": ["Background=Transparent"]},
+      {"target": "Grid#FileExplorerAddressBarGrid, AutoSuggestBox#FileExplorerSearchBox > Grid#LayoutRoot > TextBox#TextBox", "styles": ["Background=Transparent"]}
+    ]
+  },
+  "windows-animations": {
+    "minimize_restore.effect_style": "genie",
+    "minimize_restore.duration_ms": 200,
+    "minimize_restore.unhide_taskbar": 1,
+    "minimize_restore.unhide_duration_ms": 450,
+    "window_switch.switch_animation": 1,
+    "window_switch.duration_ms": 200,
+    "diagnostics.performance_telemetry": 0
+  },
+  "shell-flyout-positions": {
+    "startMenu.horizontalAlignment": "startButtonLeft",
+    "startMenu.verticalAlignment": "windowsDefault"
+  }
+}
